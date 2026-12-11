@@ -12,12 +12,29 @@
         "zh": "说人话"
       },
       "description": {
-        "en": "Adds a plain-language skill: answers lead with the next step, define jargon inline, and turn procedures into numbered steps. Load it with /plain-language, or let it load when you say you are not technical.",
-        "zh": "新增一个「说人话」技能：回答先给结论或下一步，术语就地解释，操作写成编号步骤。可以打 /plain-language 调用，也可以在说「我是新手」「讲简单点」时自动加载。"
+        "en": "Answers in plain language: the next step first, jargon explained inline, procedures as numbered steps. Load it with /plain-language, or let it load when you say you are not technical.",
+        "zh": "用大白话回答：先说下一步做什么，专业词第一次出现就解释，操作写成编号步骤。说「我是新手」「没听懂」「讲简单点」会自动生效，也可以直接输入 /plain-language 调用。"
       },
       "icon": "icons/plain-language.svg",
       "author": "李宗蔚",
       "versions": [
+        {
+          "version": "1.0.1",
+          "publishTimestamp": 1796970000,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mingli2026/dsh-plugins",
+            "commit": "a8681b3187b3cfdc14e8bf57dc9ab63c781dbf0a",
+            "path": "plugin"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          },
+          "changelog": {
+            "en": "Chinese display name and descriptions; a beginner-friendly detail page.",
+            "zh": "插件卡片和详情页改为中文，详情页按新手视角重写。"
+          }
+        },
         {
           "version": "1.0.0",
           "publishTimestamp": 1796964293,
