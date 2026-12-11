@@ -1,0 +1,42 @@
+{
+  "format": 1,
+  "title": {
+    "en": "Plain language plugins",
+    "zh": "说人话插件"
+  },
+  "plugins": [
+    {
+      "name": "dsh-plugin-plain-language",
+      "title": {
+        "en": "Plain language",
+        "zh": "说人话"
+      },
+      "description": {
+        "en": "Adds a plain-language skill: answers lead with the next step, define jargon inline, and turn procedures into numbered steps. Load it with /plain-language, or let it load when you say you are not technical.",
+        "zh": "新增一个「说人话」技能：回答先给结论或下一步，术语就地解释，操作写成编号步骤。可以打 /plain-language 调用，也可以在说「我是新手」「讲简单点」时自动加载。"
+      },
+      "icon": "icons/plain-language.svg",
+      "author": "李宗蔚",
+      "versions": [
+        {
+          "version": "1.0.0",
+          "publishTimestamp": 1796964293,
+          "source": {
+            "type": "git",
+            "url": "https://github.com/mingli2026/dsh-plugins",
+            "commit": "a3c41d46ba2652423d382147e1a63f90af825ac0",
+            "path": "plugin"
+          },
+          "engines": {
+            "dsh": ">=0.2.2-rc.5"
+          }
+        }
+      ],
+      "repository": {
+        "url": "https://github.com/mingli2026/dsh-plugins",
+        "directory": "plugin"
+      },
+      "homepage": "https://github.com/mingli2026/dsh-plugins#readme"
+    }
+  ]
+}
