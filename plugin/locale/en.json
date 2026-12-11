@@ -1,0 +1,7 @@
+{
+  "meta": {
+    "title": "Plain language",
+    "description": "Adds a plain-language skill: answers lead with the next step, define jargon inline, and turn procedures into numbered steps. Load it with /plain-language, or let it load when you say you are not technical, that you did not understand, or ask for a simpler explanation. Code, commands, file paths, error text, and on-screen labels stay verbatim, and risk warnings are never dropped. The skill loads only on demand and does not change your files or settings; turning this bundle off removes it.",
+    "detail": "docs/DETAIL.md"
+  }
+}
