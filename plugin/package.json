@@ -1,6 +1,6 @@
 {
   "name": "dsh-plugin-plain-language",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Adds a plain-language skill: jargon-free answers that lead with the next action, define terms inline, and keep code, commands, paths, and error text verbatim.",
   "type": "module",
   "main": "index.js",
